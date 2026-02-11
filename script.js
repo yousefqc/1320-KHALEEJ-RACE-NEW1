@@ -1,6 +1,6 @@
 // ⚠️ مهم: حط روابط الويب هوك هنا
-const WEBHOOK_TOURNAMENT = "PUT_YOUR_TOURNAMENT_WEBHOOK_HERE";
-const WEBHOOK_TEAM       = "PUT_YOUR_TEAM_WEBHOOK_HERE";
+const WEBHOOK_TOURNAMENT = "https://discordapp.com/api/webhooks/1471201409142624431/pDp-OLC_M4BfDNCfpumA42ZV8Ukl57IgiLX7K0XHPs2LLMoYRBsk3p9aobrKbA57N79T";
+const WEBHOOK_TEAM       = "https://discordapp.com/api/webhooks/1471203860021514393/fTtvFIp8UO94VDxdt6CK8DIQHiYOvFdu6OqQoQuwtyIRUD7yX21kqv3TMoLqZZh8tvwI";
 
 // تخزين محلي عشان تبقى البيانات حتى بعد تحديث الصفحة
 const LS_PLAYERS = "krc_players_v2";
